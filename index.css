@@ -1,0 +1,72 @@
+body {
+    background-image: url('images/Circut-Background.webp');
+    background-color: black;
+}
+nav {
+    background-color: purple;
+    color: lightgrey;
+    border: solid black 20px;
+}
+ul {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    justify-content: space-between;
+    margin-left: 25%;
+    font-size: 20px;
+}
+.bottmnav {
+    background-color: purple;
+    color: lightgrey;
+    border: solid black 20px;
+    margin-top: 40px;
+    
+}
+nav img {
+    height: 4%;
+    width: 4%;
+    margin-top: 40px;
+    margin-left: 40px;
+}
+.wwrimg img {
+    height: 95%;
+    width: 95%;
+    margin-left: 40px;
+}
+.compimg {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: auto;
+    justify-items: center;
+}
+.compimg img {
+    margin-top: 40px;
+    height: 500px;
+    width: 500px;
+}
+.bottmnav img{
+    height: 4%;
+    width: 4%;
+    margin-top: 40px;
+    margin-left: 40px;
+}
+.completed {
+    justify-items: center;
+}
+.compselector {
+    margin-left: 600px;
+    height: 600px;
+    width: auto;
+}
+.onselector {
+    margin-left: 600px;
+    height: 600px;
+    width: auto;
+}
+h1 {
+    color : white;
+    margin-left: 670px;
+}
+li a {
+    color: darkorange;
+    text-decoration: none;
+}

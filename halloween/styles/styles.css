@@ -1,0 +1,59 @@
+/* Add your CSS here to style your halloween page */
+nav {
+    background-color: #bf7b00;
+    color: yellow;
+    padding-right: 40px;
+    border: solid black 20px;
+}
+ul {
+    display: grid;
+    grid-template-columns: repeat(10, 1fr);
+    justify-content: space-between;
+}
+body {
+    background-color: black;
+    text-align: center;
+    color: yellow;
+}
+nav ul {
+    width: auto;
+    list-style: none;
+}
+nav li:nth-child(1) {
+    grid-column: 1/2;
+}
+nav li:nth-child(2) {
+    grid-column: 4/5;
+}
+nav li:nth-child(3) {
+    grid-column: 7/8;
+}
+nav li:nth-child(4) {
+    grid-column: 10/-1;
+}
+main img {
+    height: 1000px;
+    width: auto;
+}
+p {
+    max-width: 800px;
+    text-align: center;
+    justify-content: center;
+    margin-left: 400px;
+    color: #a1a32a;
+}
+h2 {
+    color: #570000;
+}
+h1 {
+    color: #570000;
+}
+footer {
+    color: #a1a32a;
+}
+li:hover {
+    color: #570000;
+}
+h2:hover {
+    color: #bf7b00;
+}

@@ -1,0 +1,89 @@
+body {
+    background-image: url('images/Circut-Background.webp');
+    background-color: black;
+}
+nav {
+    background-color: purple;
+    color: lightgrey;
+    border: solid black 20px;
+}
+ul {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    justify-content: space-between;
+    margin-left: 25%;
+    font-size: 20px;
+}
+.bottmnav {
+    background-color: purple;
+    color: lightgrey;
+    border: solid black 20px;
+    margin-top: 40px;
+    
+}
+nav img {
+    height: 4%;
+    width: 4%;
+    margin-top: 40px;
+    margin-left: 40px;
+}
+.wwrimg img {
+    height: 500px;
+    width: 500px;
+    margin-top: 40px;
+    margin-left: 200px;
+}
+.compimg img {
+    margin-left: 200px;
+    height: 500px;
+    width: 500px;
+    margin-top: 40px;
+}
+.bottmnav img{
+    height: 4%;
+    width: 4%;
+    margin-top: 40px;
+    margin-left: 40px;
+}
+.ice1 img {
+    height: 500px;
+    width: 500px;
+    margin-top: 40px;
+    margin-left: 200px;
+}
+.ice2 img {
+    height: 500px;
+    width: 500px;
+    margin-top: 40px;
+    margin-left: 200px;
+}
+.wwrimg {
+    color: white;
+}
+.p1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-items: center;
+}
+.p2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-items: center;
+    color: white;
+}
+.p3 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-items: center;
+    color: white;
+}
+.p4 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-items: center;
+    color: white;
+}
+li a {
+    color: darkorange;
+    text-decoration: none;
+}
